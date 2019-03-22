@@ -1,6 +1,6 @@
 Battle ships is a turn based game where two players duke it out to see who sinks all their opponents battle ships first.
 
-**### Setting up a game:###**
+# ** Setting up a game:**
 Players decide who goes first. Each player then places all of their ships within a gridded board (sizes may vary), denoted as a combination of a letter and a number. 
 
 **Starting a game:**
