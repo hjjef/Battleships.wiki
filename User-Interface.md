@@ -1,0 +1,1 @@
+Information regarding user interface for the Battleships game.
