@@ -1,1 +1,1 @@
-Welcome to the Battleships wiki!
+[Team Details](https://github.com/hjjef/Battleships/wiki/Team-Details)
