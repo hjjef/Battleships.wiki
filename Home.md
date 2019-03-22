@@ -3,3 +3,5 @@
 [Game Overview](https://github.com/hjjef/Battleships/wiki/Game-Overview)
 
 [Gameplay](https://github.com/hjjef/Battleships/wiki/Gameplay)
+
+[User Interface](https://github.com/hjjef/Battleships/wiki/User-Interface)
