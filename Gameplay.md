@@ -1,1 +1,1 @@
-Describe Mechanics/rules here
+Battle ships is a turn based game where two players duke it out to see who sinks all their opponents battle ships first.
