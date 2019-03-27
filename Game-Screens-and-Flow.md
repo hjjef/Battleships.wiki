@@ -17,3 +17,8 @@ After entering the game, the player will have to position his/her ships onto the
 
 After the player is done creating the strategy, he/her can proceed to the main gameplay. The player can still pause or exit the game at this stage.
 
+##End of Game
+![GameOver](https://rebound-revenge.co.uk/images/screenshots/iphone/607/game-over-lose.png)
+
+A game over screen appears at the end of the game. If the player wins the text below game over reads "You win" otherwise it reads "You lose". There are options to "restart" the game or to "end game". There is also a running score of this session.
+
