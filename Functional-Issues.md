@@ -1,3 +1,2 @@
 ## List of Functional Issues with Battleships
-* Problem 1
-* Problem 2
+* Legacy edition doesn't work on mac.
