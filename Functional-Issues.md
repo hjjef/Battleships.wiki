@@ -2,6 +2,10 @@
 * Legacy edition doesn't work on mac.
 * Can't move ships around when choosing positions.
 
+## To DO
+* Seagrid Adapter file SeaGripAdapter Function
+    * // TODO: Warning!!!! NULL EXPRESSION DETECTED....
+
 
 **Existing Documentation**
 
